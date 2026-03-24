@@ -1,5 +1,6 @@
 import requests # FIXED 1: Added requests import
 from apify_client import ApifyClient
+import os
 
 class NaukriScraper:
     def __init__(self, api_token):
